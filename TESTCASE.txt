@@ -1,0 +1,137 @@
+1 Pichu
+1 Cleffa
+1 Togepi
+1 Maushold
+1 Psyduck
+1 Growlithe
+1 Spheal
+1 Gulpin
+1 Cinccino
+1 Mudkip
+1 Slowpoke
+1 Jirachi
+1 Lickitung
+1 Spoink
+1 Mimikyu
+1 Piplup
+1 Flaaffy
+1 Appletun
+1 Snom
+1 Wooper
+
+2 Pichu Cleffa 3
+2 Cleffa Togepi 2
+2 Togepi Maushold 4
+2 Maushold Psyduck 1
+2 Psyduck Growlithe 5
+2 Growlithe Spheal 3
+2 Spheal Gulpin 2
+2 Gulpin Cinccino 4
+2 Cinccino Mudkip 2
+2 Mudkip Slowpoke 3
+2 Slowpoke Jirachi 5
+2 Jirachi Lickitung 1
+2 Lickitung Spoink 2
+2 Spoink Mimikyu 3
+2 Mimikyu Piplup 1
+2 Piplup Flaaffy 3
+2 Flaaffy Appletun 2
+2 Appletun Snom 4
+2 Snom Wooper 1
+2 Wooper Pichu 2
+2 Maushold Gulpin 6
+2 Growlithe Cinccino 5
+2 Spheal Mudkip 2
+2 Gulpin Slowpoke 3
+2 Cinccino Jirachi 4
+2 Mudkip Lickitung 3
+2 Slowpoke Spoink 2
+2 Jirachi Mimikyu 3
+2 Lickitung Piplup 2
+2 Spoink Flaaffy 3
+2 Mimikyu Appletun 2
+2 Piplup Snom 3
+2 Flaaffy Wooper 1
+2 Appletun Pichu 4
+2 Snom Cleffa 2
+2 Wooper Togepi 3
+2 Pichu Maushold 3
+2 Cleffa Psyduck 4
+2 Togepi Growlithe 5
+2 Maushold Spheal 2
+
+3 Pichu
+3 Cleffa
+3 Togepi
+3 Maushold
+3 Psyduck
+3 Growlithe
+3 Spheal
+3 Gulpin
+3 Cinccino
+3 Mudkip
+3 Slowpoke
+3 Jirachi
+3 Lickitung
+3 Spoink
+3 Mimikyu
+3 Piplup
+3 Flaaffy
+3 Appletun
+3 Snom
+3 Wooper
+
+4 Pichu Cleffa
+4 Maushold Psyduck
+4 Cinccino Mudkip
+4 Slowpoke Jirachi
+4 Appletun Snom
+4 Growlithe Mudkip
+4 Jirachi Lickitung
+4 Mimikyu Appletun
+4 Cleffa Snom
+4 Wooper Pichu
+
+5 Pichu
+5 Togepi
+5 Gulpin
+5 Jirachi
+5 Mimikyu
+5 Flaaffy
+5 Wooper
+5 Cleffa
+5 Mudkip
+5 Lickitung
+
+6 Pichu
+6 Cleffa
+6 Togepi
+6 Maushold
+6 Psyduck
+6 Growlithe
+6 Spheal
+6 Gulpin
+6 Cinccino
+6 Mudkip
+
+7 Pichu Wooper
+7 Cleffa Appletun
+7 Psyduck Spheal
+7 Mimikyu Piplup
+7 Mudkip Growlithe
+
+8
+8
+8
+
+9 Pichu Snom
+9 Maushold Jirachi
+9 Cleffa Wooper
+
+10
+10
+10
+
+11
+11
+11

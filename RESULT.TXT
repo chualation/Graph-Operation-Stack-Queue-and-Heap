@@ -1,0 +1,706 @@
+4
+
+4
+
+4
+
+5
+
+3
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+1
+
+1
+
+1
+
+1
+
+1
+
+0
+
+1
+
+1
+
+1
+
+1
+
+Pichu
+Appletun
+Cleffa
+Maushold
+Wooper
+Flaaffy
+Mimikyu
+Snom
+Psyduck
+Togepi
+Gulpin
+Spheal
+Piplup
+Spoink
+Jirachi
+Growlithe
+Cinccino
+Slowpoke
+Mudkip
+Lickitung
+
+Togepi
+Cleffa
+Growlithe
+Maushold
+Wooper
+Pichu
+Psyduck
+Snom
+Cinccino
+Spheal
+Gulpin
+Flaaffy
+Appletun
+Piplup
+Jirachi
+Mudkip
+Slowpoke
+Spoink
+Mimikyu
+Lickitung
+
+Gulpin
+Cinccino
+Maushold
+Slowpoke
+Spheal
+Growlithe
+Jirachi
+Mudkip
+Pichu
+Psyduck
+Togepi
+Spoink
+Lickitung
+Mimikyu
+Appletun
+Cleffa
+Wooper
+Flaaffy
+Piplup
+Snom
+
+Jirachi
+Cinccino
+Lickitung
+Mimikyu
+Slowpoke
+Growlithe
+Gulpin
+Mudkip
+Piplup
+Spoink
+Appletun
+Psyduck
+Spheal
+Togepi
+Maushold
+Flaaffy
+Snom
+Pichu
+Cleffa
+Wooper
+
+Mimikyu
+Appletun
+Jirachi
+Piplup
+Spoink
+Flaaffy
+Pichu
+Snom
+Cinccino
+Lickitung
+Slowpoke
+Wooper
+Cleffa
+Maushold
+Growlithe
+Gulpin
+Mudkip
+Togepi
+Psyduck
+Spheal
+
+Flaaffy
+Appletun
+Piplup
+Spoink
+Wooper
+Mimikyu
+Pichu
+Snom
+Lickitung
+Slowpoke
+Togepi
+Jirachi
+Cleffa
+Maushold
+Mudkip
+Gulpin
+Growlithe
+Cinccino
+Psyduck
+Spheal
+
+Wooper
+Flaaffy
+Pichu
+Snom
+Togepi
+Appletun
+Piplup
+Spoink
+Cleffa
+Maushold
+Growlithe
+Mimikyu
+Lickitung
+Slowpoke
+Psyduck
+Gulpin
+Spheal
+Cinccino
+Jirachi
+Mudkip
+
+Cleffa
+Pichu
+Psyduck
+Snom
+Togepi
+Appletun
+Maushold
+Wooper
+Growlithe
+Piplup
+Flaaffy
+Mimikyu
+Gulpin
+Spheal
+Cinccino
+Lickitung
+Spoink
+Jirachi
+Slowpoke
+Mudkip
+
+Mudkip
+Cinccino
+Lickitung
+Slowpoke
+Spheal
+Growlithe
+Gulpin
+Jirachi
+Piplup
+Spoink
+Maushold
+Psyduck
+Togepi
+Mimikyu
+Flaaffy
+Snom
+Pichu
+Cleffa
+Wooper
+Appletun
+
+Lickitung
+Jirachi
+Mudkip
+Piplup
+Spoink
+Cinccino
+Mimikyu
+Slowpoke
+Spheal
+Flaaffy
+Snom
+Growlithe
+Gulpin
+Appletun
+Maushold
+Wooper
+Cleffa
+Psyduck
+Togepi
+Pichu
+
+Pichu
+Appletun
+Flaaffy
+Piplup
+Lickitung
+Jirachi
+Cinccino
+Growlithe
+Psyduck
+Spheal
+Togepi
+Gulpin
+Slowpoke
+Mudkip
+Spoink
+Mimikyu
+Snom
+Cleffa
+Maushold
+Wooper
+
+Cleffa
+Pichu
+Appletun
+Flaaffy
+Piplup
+Lickitung
+Jirachi
+Cinccino
+Growlithe
+Spheal
+Gulpin
+Slowpoke
+Mudkip
+Spoink
+Mimikyu
+Maushold
+Wooper
+Psyduck
+Snom
+Togepi
+
+Togepi
+Cleffa
+Pichu
+Appletun
+Flaaffy
+Piplup
+Lickitung
+Jirachi
+Cinccino
+Gulpin
+Spheal
+Slowpoke
+Mudkip
+Spoink
+Mimikyu
+Psyduck
+Snom
+Growlithe
+Maushold
+Wooper
+
+Maushold
+Gulpin
+Cinccino
+Growlithe
+Jirachi
+Lickitung
+Piplup
+Flaaffy
+Appletun
+Wooper
+Snom
+Cleffa
+Spoink
+Mimikyu
+Mudkip
+Slowpoke
+Pichu
+Psyduck
+Spheal
+Togepi
+
+Psyduck
+Cleffa
+Pichu
+Appletun
+Flaaffy
+Piplup
+Lickitung
+Jirachi
+Cinccino
+Gulpin
+Spheal
+Slowpoke
+Mudkip
+Spoink
+Mimikyu
+Wooper
+Snom
+Togepi
+Growlithe
+Maushold
+
+Growlithe
+Cinccino
+Gulpin
+Maushold
+Pichu
+Appletun
+Flaaffy
+Piplup
+Lickitung
+Spoink
+Mimikyu
+Snom
+Cleffa
+Wooper
+Slowpoke
+Jirachi
+Mudkip
+Psyduck
+Spheal
+Togepi
+
+Spheal
+Growlithe
+Cinccino
+Jirachi
+Lickitung
+Piplup
+Flaaffy
+Appletun
+Pichu
+Cleffa
+Wooper
+Snom
+Spoink
+Mimikyu
+Slowpoke
+Psyduck
+Togepi
+Gulpin
+Maushold
+Mudkip
+
+Gulpin
+Cinccino
+Growlithe
+Psyduck
+Cleffa
+Pichu
+Appletun
+Flaaffy
+Piplup
+Lickitung
+Spoink
+Mimikyu
+Wooper
+Snom
+Togepi
+Jirachi
+Mudkip
+Maushold
+Slowpoke
+Spheal
+
+Cinccino
+Growlithe
+Psyduck
+Cleffa
+Pichu
+Appletun
+Flaaffy
+Piplup
+Lickitung
+Spoink
+Slowpoke
+Mimikyu
+Wooper
+Snom
+Maushold
+Spheal
+Togepi
+Gulpin
+Jirachi
+Mudkip
+
+Mudkip
+Cinccino
+Growlithe
+Psyduck
+Cleffa
+Pichu
+Appletun
+Flaaffy
+Piplup
+Spoink
+Mimikyu
+Wooper
+Snom
+Maushold
+Togepi
+Gulpin
+Jirachi
+Lickitung
+Slowpoke
+Spheal
+
+1
+
+1
+
+1
+
+1
+
+1
+
+MST(G) = (V,E)
+V = {Appletun, Cinccino, Cleffa, Flaaffy, Growlithe, Gulpin, Jirachi, Lickitung, Maushold, Mimikyu, Mudkip, Pichu, Piplup, Psyduck, Slowpoke, Snom, Spheal, Spoink, Togepi, Wooper}
+E = {
+    (Appletun, Flaaffy, 2),
+    (Appletun, Mimikyu, 2),
+    (Cinccino, Mudkip, 2),
+    (Cleffa, Snom, 2),
+    (Cleffa, Togepi, 2),
+    (Flaaffy, Wooper, 1),
+    (Growlithe, Spheal, 3),
+    (Gulpin, Spheal, 2),
+    (Jirachi, Lickitung, 1),
+    (Lickitung, Mudkip, 3),
+    (Lickitung, Piplup, 2),
+    (Lickitung, Spoink, 2),
+    (Maushold, Psyduck, 1),
+    (Maushold, Spheal, 2),
+    (Mimikyu, Piplup, 1),
+    (Mudkip, Spheal, 2),
+    (Pichu, Wooper, 2),
+    (Slowpoke, Spoink, 2),
+    (Snom, Wooper, 1)
+}
+Total Edge Weight: 35
+
+MST(G) = (V,E)
+V = {Appletun, Cinccino, Cleffa, Flaaffy, Growlithe, Gulpin, Jirachi, Lickitung, Maushold, Mimikyu, Mudkip, Pichu, Piplup, Psyduck, Slowpoke, Snom, Spheal, Spoink, Togepi, Wooper}
+E = {
+    (Appletun, Flaaffy, 2),
+    (Appletun, Mimikyu, 2),
+    (Cinccino, Mudkip, 2),
+    (Cleffa, Snom, 2),
+    (Cleffa, Togepi, 2),
+    (Flaaffy, Wooper, 1),
+    (Growlithe, Spheal, 3),
+    (Gulpin, Spheal, 2),
+    (Jirachi, Lickitung, 1),
+    (Lickitung, Mudkip, 3),
+    (Lickitung, Piplup, 2),
+    (Lickitung, Spoink, 2),
+    (Maushold, Psyduck, 1),
+    (Maushold, Spheal, 2),
+    (Mimikyu, Piplup, 1),
+    (Mudkip, Spheal, 2),
+    (Pichu, Wooper, 2),
+    (Slowpoke, Spoink, 2),
+    (Snom, Wooper, 1)
+}
+Total Edge Weight: 35
+
+MST(G) = (V,E)
+V = {Appletun, Cinccino, Cleffa, Flaaffy, Growlithe, Gulpin, Jirachi, Lickitung, Maushold, Mimikyu, Mudkip, Pichu, Piplup, Psyduck, Slowpoke, Snom, Spheal, Spoink, Togepi, Wooper}
+E = {
+    (Appletun, Flaaffy, 2),
+    (Appletun, Mimikyu, 2),
+    (Cinccino, Mudkip, 2),
+    (Cleffa, Snom, 2),
+    (Cleffa, Togepi, 2),
+    (Flaaffy, Wooper, 1),
+    (Growlithe, Spheal, 3),
+    (Gulpin, Spheal, 2),
+    (Jirachi, Lickitung, 1),
+    (Lickitung, Mudkip, 3),
+    (Lickitung, Piplup, 2),
+    (Lickitung, Spoink, 2),
+    (Maushold, Psyduck, 1),
+    (Maushold, Spheal, 2),
+    (Mimikyu, Piplup, 1),
+    (Mudkip, Spheal, 2),
+    (Pichu, Wooper, 2),
+    (Slowpoke, Spoink, 2),
+    (Snom, Wooper, 1)
+}
+Total Edge Weight: 35
+
+Pichu -> Wooper -> Snom; Total edge cost = 3
+
+Maushold -> Spheal -> Mudkip -> Lickitung -> Jirachi; Total edge cost = 8
+
+Cleffa -> Snom -> Wooper; Total edge cost = 3
+
+G = (V,E)
+V = {Appletun, Cinccino, Cleffa, Flaaffy, Growlithe, Gulpin, Jirachi, Lickitung, Maushold, Mimikyu, Mudkip, Pichu, Piplup, Psyduck, Slowpoke, Snom, Spheal, Spoink, Togepi, Wooper}
+E = {
+    (Appletun, Flaaffy, 2),
+    (Appletun, Mimikyu, 2),
+    (Appletun, Pichu, 4),
+    (Appletun, Snom, 4),
+    (Cinccino, Growlithe, 5),
+    (Cinccino, Gulpin, 4),
+    (Cinccino, Jirachi, 4),
+    (Cinccino, Mudkip, 2),
+    (Cleffa, Pichu, 3),
+    (Cleffa, Psyduck, 4),
+    (Cleffa, Snom, 2),
+    (Cleffa, Togepi, 2),
+    (Flaaffy, Piplup, 3),
+    (Flaaffy, Spoink, 3),
+    (Flaaffy, Wooper, 1),
+    (Growlithe, Psyduck, 5),
+    (Growlithe, Spheal, 3),
+    (Growlithe, Togepi, 5),
+    (Gulpin, Maushold, 6),
+    (Gulpin, Slowpoke, 3),
+    (Gulpin, Spheal, 2),
+    (Jirachi, Lickitung, 1),
+    (Jirachi, Mimikyu, 3),
+    (Jirachi, Slowpoke, 5),
+    (Lickitung, Mudkip, 3),
+    (Lickitung, Piplup, 2),
+    (Lickitung, Spoink, 2),
+    (Maushold, Pichu, 3),
+    (Maushold, Psyduck, 1),
+    (Maushold, Spheal, 2),
+    (Maushold, Togepi, 4),
+    (Mimikyu, Piplup, 1),
+    (Mimikyu, Spoink, 3),
+    (Mudkip, Slowpoke, 3),
+    (Mudkip, Spheal, 2),
+    (Pichu, Wooper, 2),
+    (Piplup, Snom, 3),
+    (Slowpoke, Spoink, 2),
+    (Snom, Wooper, 1),
+    (Togepi, Wooper, 3)
+}
+
+G = (V,E)
+V = {Appletun, Cinccino, Cleffa, Flaaffy, Growlithe, Gulpin, Jirachi, Lickitung, Maushold, Mimikyu, Mudkip, Pichu, Piplup, Psyduck, Slowpoke, Snom, Spheal, Spoink, Togepi, Wooper}
+E = {
+    (Appletun, Flaaffy, 2),
+    (Appletun, Mimikyu, 2),
+    (Appletun, Pichu, 4),
+    (Appletun, Snom, 4),
+    (Cinccino, Growlithe, 5),
+    (Cinccino, Gulpin, 4),
+    (Cinccino, Jirachi, 4),
+    (Cinccino, Mudkip, 2),
+    (Cleffa, Pichu, 3),
+    (Cleffa, Psyduck, 4),
+    (Cleffa, Snom, 2),
+    (Cleffa, Togepi, 2),
+    (Flaaffy, Piplup, 3),
+    (Flaaffy, Spoink, 3),
+    (Flaaffy, Wooper, 1),
+    (Growlithe, Psyduck, 5),
+    (Growlithe, Spheal, 3),
+    (Growlithe, Togepi, 5),
+    (Gulpin, Maushold, 6),
+    (Gulpin, Slowpoke, 3),
+    (Gulpin, Spheal, 2),
+    (Jirachi, Lickitung, 1),
+    (Jirachi, Mimikyu, 3),
+    (Jirachi, Slowpoke, 5),
+    (Lickitung, Mudkip, 3),
+    (Lickitung, Piplup, 2),
+    (Lickitung, Spoink, 2),
+    (Maushold, Pichu, 3),
+    (Maushold, Psyduck, 1),
+    (Maushold, Spheal, 2),
+    (Maushold, Togepi, 4),
+    (Mimikyu, Piplup, 1),
+    (Mimikyu, Spoink, 3),
+    (Mudkip, Slowpoke, 3),
+    (Mudkip, Spheal, 2),
+    (Pichu, Wooper, 2),
+    (Piplup, Snom, 3),
+    (Slowpoke, Spoink, 2),
+    (Snom, Wooper, 1),
+    (Togepi, Wooper, 3)
+}
+
+G = (V,E)
+V = {Appletun, Cinccino, Cleffa, Flaaffy, Growlithe, Gulpin, Jirachi, Lickitung, Maushold, Mimikyu, Mudkip, Pichu, Piplup, Psyduck, Slowpoke, Snom, Spheal, Spoink, Togepi, Wooper}
+E = {
+    (Appletun, Flaaffy, 2),
+    (Appletun, Mimikyu, 2),
+    (Appletun, Pichu, 4),
+    (Appletun, Snom, 4),
+    (Cinccino, Growlithe, 5),
+    (Cinccino, Gulpin, 4),
+    (Cinccino, Jirachi, 4),
+    (Cinccino, Mudkip, 2),
+    (Cleffa, Pichu, 3),
+    (Cleffa, Psyduck, 4),
+    (Cleffa, Snom, 2),
+    (Cleffa, Togepi, 2),
+    (Flaaffy, Piplup, 3),
+    (Flaaffy, Spoink, 3),
+    (Flaaffy, Wooper, 1),
+    (Growlithe, Psyduck, 5),
+    (Growlithe, Spheal, 3),
+    (Growlithe, Togepi, 5),
+    (Gulpin, Maushold, 6),
+    (Gulpin, Slowpoke, 3),
+    (Gulpin, Spheal, 2),
+    (Jirachi, Lickitung, 1),
+    (Jirachi, Mimikyu, 3),
+    (Jirachi, Slowpoke, 5),
+    (Lickitung, Mudkip, 3),
+    (Lickitung, Piplup, 2),
+    (Lickitung, Spoink, 2),
+    (Maushold, Pichu, 3),
+    (Maushold, Psyduck, 1),
+    (Maushold, Spheal, 2),
+    (Maushold, Togepi, 4),
+    (Mimikyu, Piplup, 1),
+    (Mimikyu, Spoink, 3),
+    (Mudkip, Slowpoke, 3),
+    (Mudkip, Spheal, 2),
+    (Pichu, Wooper, 2),
+    (Piplup, Snom, 3),
+    (Slowpoke, Spoink, 2),
+    (Snom, Wooper, 1),
+    (Togepi, Wooper, 3)
+}
+
